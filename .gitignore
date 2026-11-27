@@ -1,0 +1,4 @@
+# Entornos y temporales
+.DS_Store
+*.log
+*.tmp
